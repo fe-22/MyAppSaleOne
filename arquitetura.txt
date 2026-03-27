@@ -1,0 +1,30 @@
+com.example.myappsaleone/
+├── data/
+│   ├── database/
+│   │   ├── AppDatabase.kt
+│   │   ├── dao/
+│   │   │   ├── CompradorDao.kt
+│   │   │   ├── ProdutoDao.kt
+│   │   │   ├── VendaDao.kt
+│   │   │   └── ParcelaDao.kt
+│   │   └── entities/
+│   │       ├── Comprador.kt
+│   │       ├── Produto.kt
+│   │       ├── Venda.kt
+│   │       └── Parcela.kt
+│   ├── repository/
+│   │   └── VendaRepository.kt
+│   └── model/ (opcional)
+├── domain/
+│   ├── models/
+│   │   └── VendaCompleta.kt
+│   └── usecases/
+│       ├── SalvarVendaUseCase.kt
+│       └── GerarPdfUseCase.kt
+├── presentation/
+│   ├── ui/
+│   │   ├── MainActivity.kt
+│   │   └── MainViewModel.kt
+│   └── adapters/ (se houver RecyclerView)
+└── utils/
+    └── PdfGenerator.kt
